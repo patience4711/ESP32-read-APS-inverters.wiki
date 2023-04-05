@@ -1,10 +1,3 @@
-Editing 1 GENERAL
- 
- 
-1 GENERAL
-    
-Edit mode: 
-Markdown
 ## working
 This ESP-ECU consists of an ESP module and a zigbee module (see hardware). The modules are via a serial port connected. The device has 2 radio's, one for wifi (the Esp) and one for zigbee (the cc25xx). 
 
