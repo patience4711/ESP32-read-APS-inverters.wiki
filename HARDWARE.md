@@ -6,7 +6,8 @@ for this project you need:
 * 5 dupont wires (or soldering skills) <br> 
 
 Optional you can connect an LED and a tactile button. This is convenient when you put the device in a housing.<br><br>
-![minhw](https://user-images.githubusercontent.com/12282915/170528958-0b60453e-729c-41cb-9198-3b2f78780f35.jpg)
+![min_hardware](https://user-images.githubusercontent.com/12282915/230369969-7a711c03-ca7b-4baa-9a99-e3cf2f364e12.jpg)
+
  
 ## The ESP32 
 This is the micro cpu that connects to the user via wifi, and to the Zigbee module via serial. All zigbee commands come from the ESP32 and are broadcasted by the zigbee radio module.
