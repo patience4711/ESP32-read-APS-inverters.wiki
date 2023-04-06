@@ -24,6 +24,6 @@ When successfully flashed we reconnect the cc25xx to our ESP.
 
 ## operation
 Please note that for the normal operation the cc2530 should be wired according to the picture below. 
-![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172827645-ee785df4-2103-46e1-90ed-cf2f6ea5b6f3.jpg)
+![ESP32_25xx](https://user-images.githubusercontent.com/12282915/230151073-94d9bffd-84eb-4e33-8ce8-b146c5cd8885.jpg)
 
 
