@@ -19,7 +19,7 @@ The software only needs to be flashed once. Future updates are very convenient v
 ## The Zigbeemodule
 This is the component that talks wireless to the inverter via Zigbee. It translates the serial commands from the ESP to a zigbee broadcast for the inverters and receives the answers.
 Also on this component a software is running that should be flashed on it.
-There are several ways to do this, see the internet. The most convenient way is to install a small program on a Raspberry PI, connect some wires betweeen the Raspberry and the ZB and run it. <br>For more information visit [ZIGBEE MODULE](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/6-ZIGBEE-MODULE)](https://github.com/patience4711/ESP32-read-APS-inverters/wiki/ZIGBEE-MODULE).
+There are several ways to do this, see the internet. The most convenient way is to install a small program on a Raspberry PI, connect some wires betweeen the Raspberry and the ZB and run it. <br>For more information visit [ZIGBEE MODULE](https://github.com/patience4711/ESP32-read-APS-inverters/wiki/ZIGBEE-MODULE).
  
 ## wiring for operations
 ![ESP32_25xx](https://user-images.githubusercontent.com/12282915/230151073-94d9bffd-84eb-4e33-8ce8-b146c5cd8885.jpg)
