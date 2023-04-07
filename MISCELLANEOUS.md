@@ -1,5 +1,6 @@
 ## SOFTWARE UPDATE:
-The software on the ESP32-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
+The software on the ESP32-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the softwareupdate.bin file and click 'update'.<br>
+If the binary has been uploaded, you have to reboot the ESP. Go back to the menu page and click reboot.<br>
 Please note that this method only replaces the software on the ESP32, not on the zigbee module.
 
 ## request data via http:
