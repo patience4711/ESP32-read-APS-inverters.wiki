@@ -1,9 +1,10 @@
 This system has a lot of debug capabilities. There is an infopage with a variables dump that can indicate where values are wrong.
 Furtermore there is a log that shows when erroneous events occurred. And we have the serial console.<br>
+
 ## Zigbee Signal Quality
-When the signal quality is bad, the communication may have errors. So we have to position the esp-ecu as such that the range is short and there are as few obstacles as possible. You can find the best position with the help of the signal quality value that is displayed in the infopage under 'paired inverters'.
+When the signal quality is bad, the communication may have errors. So we have to position the esp-ecu as such that the range is short and there are as few obstacles as possible. You can find the best position with the help of the signal quality value that is displayed in data page of the inverter.
 ## console
-To use the console you have to open a serial monitor to the USB port of your device. Or use the "serial communicator" included in the zipfile.
+To use the serial console you have to open a serial monitor to the USB port of your device. Or use the "serial communicator" included in the zipfile.
 Via the serial console we can do various tests and watch the debug info on the screen. The console commands are always preceded with '10;'.<br>
 When we open the console, the output of a poll shows up in the screen. Some commands:
 * 10;LIST // lists all commands
@@ -25,6 +26,10 @@ The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the
 
 ## 10;DIAG
 if you issue this command, the serial console shows extended debug output. The answer = 'set diagnose to 1'.
+
+## test serial port
+If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type 10;zbt=12AB24. Your message (converted zo a zigbee message) will be echoed back.
+
 ## Zigbee loopback
 To test if the zigbee module is correctly wired, we can issue a zigbee command like '10;zbt=2710AABBCC'. The console shows:
 * going to send a teststring, len=17
