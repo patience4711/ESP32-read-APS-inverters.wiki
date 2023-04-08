@@ -28,7 +28,7 @@ The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the
 if you issue this command, the serial console shows extended debug output. The answer = 'set diagnose to 1'.
 
 ## test serial port
-If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type 10;zbt=12AB24. Your message (converted zo a zigbee message) will be echoed back.
+If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type a message like **10;zbt=12AB24**. Your message (converted to a zigbee message) will be echo-ed back.
 
 ## Zigbee loopback
 To test if the zigbee module is correctly wired, we can issue a zigbee command like '10;zbt=2710AABBCC'. The console shows:
