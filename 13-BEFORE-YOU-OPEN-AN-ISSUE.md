@@ -1,6 +1,6 @@
 Before opening an issue, please make sure that:
  * you've read the wiki.
- * your problem is not among the already existing issues.
+ * your problem is not among the already existing issues. Check also [here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/issues)
  * You've installed the latest version of the ESP(32)-ECU.
 
 <br>If you must open an issue please provide the following data:
