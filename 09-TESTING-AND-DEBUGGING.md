@@ -7,7 +7,7 @@ When the signal quality is bad, the communication may have errors. So we have to
 To use the serial console you have to open a serial monitor to the USB port of your device. Or use the "serial communicator" included in the zipfile.
 Via the serial console we can do various tests and watch the debug info on the screen. The console commands are always preceded with '10;'.<br>
 When we open the console, the output of a poll shows up in the screen. Some commands:
-* 10;LIST // lists all the commands
+* 10;LIST or 10;HELP // lists all the commands
 * 10;DIAG // show output in the console
 * 10;POLL=0 // poll inverter 0
 * 10;POLL=9 // poll all inverters
