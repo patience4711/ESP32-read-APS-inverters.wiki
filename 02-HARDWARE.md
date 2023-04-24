@@ -14,7 +14,8 @@ This is the micro cpu that connects to the user via wifi, and to the Zigbee modu
 
 On the ESP32 a software is running which needs to be flashed to it. Use an ESP that is cleaned from wifi credentials and filesystem. Or a new one.
 The software is packed in a binary file (e.g. ESP32-ECU-0_1.bin). This file should be flashed on the ESP. How to do that is explained in a lot of articles on the web, there is also a manual in the readMe.txt. 
-The software only needs to be flashed once. Future updates are very convenient via O.T.A. 
+The software only needs to be flashed once. Future updates are very convenient via O.T.A. <br><br>
+**Please note:** The binary is compiled with memory partition scheme: "Default 4MB with spiffs(1.2MB APP/1.5MB SPIFFS)"
 
 ## The Zigbeemodule
 This is the component that talks wireless to the inverter via Zigbee. It translates the serial commands from the ESP to a zigbee broadcast for the inverters and receives the answers.
