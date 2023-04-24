@@ -2,6 +2,7 @@
 With the help of mosquitto you can share the inverterdata with Thingspeak, Home assistant, Domoticz, or other home automation systems. If you are not familiair with mosquitto, please google to find information about concepts such as broker, topic, etc. 
 # settings
 You should enable mosquitto in the the mosquitto page. You do this by choosing one of the available mqtt formats. In the infopage you can check the state of mosquitto (should be connected).<br>
+If there is no connection, the ESP is trying to do this ever 30 seconds, you'l see the blue led blink 2 times. You should ensure that the broker exists, if not, disable MQTT.
 
 ## WORKING
 The results of the pollings are sent in the chosen format. This is always a json format. For example if your chosen format is 1, the mosquitto message will have the form {"inv_serial" : "xxxxxxxxxxxx","idx" : xxx, "nvalue" : 0,"svalue" : "90;2975.00"} so it contains also the idx of the inverter. This idx is used by Domoticz to identify the device.
