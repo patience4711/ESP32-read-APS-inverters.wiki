@@ -1,3 +1,6 @@
+## SECURITY:
+Since this software is public, it would be easy to hack. Therefor the configuration pages are only accessible from inside your own network. Now we can put it open to the world with more peace of mind. But use a strong password if you do.
+
 ## SOFTWARE UPDATE:
 The software on the ESP32-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'menu'</span> and <span class='kleur'>'fw update'</span>. At this page you can point to the softwareupdate.bin file and click 'update'.<br>
 If the binary has been uploaded, you have to reboot the ESP. Go back to the menu page and click reboot.<br>
