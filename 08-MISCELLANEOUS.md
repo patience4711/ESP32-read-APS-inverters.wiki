@@ -3,7 +3,7 @@ Since this software is public, it would be easy to hack. Therefor the configurat
 
 ## SOFTWARE UPDATE:
 The software on the ESP32-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'menu'</span> and <span class='kleur'>'fw update'</span>. At this page you can point to the softwareupdate.bin file and click 'update'.<br>
-If the binary has been uploaded, you have to reboot the ESP. Go back to the menu page and click reboot.<br>
+If the binary has been uploaded, you have to reboot the ESP. Go back to the menu page and click reboot.<br>After the reboot it happens that the blue lad is on, showing that it couldn't connect to wifi. If you reboot by pressing the reset button on the board, this is solved.
 Please note that this method only replaces the software on the ESP32, not on the zigbee module.
 
 ## request data via http:
