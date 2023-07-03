@@ -9,7 +9,7 @@ example:
 - 10:05hr Energy increase = poll 2 -/- poll 1 = 25wh ---> stacked in totalEnergy variable
 - 10:05hr 25Wh = 25/(time2-/-time1) = 25/300 = 0,08333(Wsec). Power Wh = energy increase(Wsec) * 3600 = 300(Wh) <br>
 
-The **inverter** reports a total energy value. This value increases at every poll but when the inverter reboots (when the light is insufficient), this value resets to zero.<br>
+The **inverter** reports the generated energy value per panel. This value increases at every poll but when the inverter reboots (when the light is insufficient), this value resets to zero.<br>
 The Esp keeps the sum of the increases (energy poll x+1 -/- energy poll x) and keeps doing that even after a reset of the inverter. So the total energy value is not touched by an inverter reset. 
 The energy from the inverter should be equal to the totalEnergy variable. The esp always evaluate: Is the energy reported by the inverter higher than the sum of the increases? Than the energy from the inverter is correct (the esp has rebooted). 
 If not, the sum of the increases is correct (the inverter has rebooted).<br>
