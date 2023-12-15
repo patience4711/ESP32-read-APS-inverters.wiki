@@ -3,6 +3,7 @@ In the menu item "inverters" you can add or remove inverters to your system. Ope
 Now click save, the inverter will be saved and the ESP32-ECU reboots. 
 
 ## pairing
+Remember that pairing only works when the inverter has been started, so during the day, preferably with some sun.
 The inverter must be binded (paired) to the Zigbee network. When you go back to the menu 'inverters' you can see which inverters are registered. In the status field you can also see if they are paired. When paired there is an id in this field, e.g. 0x12AB. 
 
 To the left you'l see a button 'pair'. If you click this, the pairing process starts.<br>
