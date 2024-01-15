@@ -17,6 +17,12 @@ The software is packed in a binary file (e.g. ESP32-ECU-0_1.bin). This file shou
 The software only needs to be flashed once. Future updates are very convenient via O.T.A. <br><br>
 **Please note:** The binary is compiled with memory partition scheme: "Default 4MB with spiffs(1.2MB APP/1.5MB SPIFFS)"
 
+## Flashing the ESP32
+It seems that this is causing troubles sometimes, so here are some hints.
+If you can work with arduino IDE, first flash another small programm so that the bootlader and partitiontable are in place.
+Then use use FLASH_DOWNLOAD_TOOLS_V3.4.4 (from the manufacturer espressif) to flash the .bin file at address 0x10000.
+Another smart way If you can work with arduino IDE: First flash an ota update software (from the examples "OtaWebUpdater") and use this to flash the .bin file.
+
 ## The Zigbeemodule
 This is the component that talks wireless to the inverter via Zigbee. It translates the serial commands from the ESP to a zigbee broadcast for the inverters and receives the answers.
 Also on this component a software is running that should be flashed on it.
