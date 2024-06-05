@@ -27,7 +27,7 @@ When we issue a command via serial console this only contains the command and th
 The 'FE', length and checksum are added by the software. Examen 'sendZB' in the output.
 
 ## 10;DIAG
-We can set a vaiable 'diagnose' to determine if and where debugging output is displayed. This value is set via the console and is saved in EEPROM. When the value of diagNose = 1, all debug output is sent to the console and when it is 2, the output goes to serial console. If you set diagNose to 2 and reboot, you can follow the complete boot-up process via serial. <br>
+We can set a variable 'diagnose' to determine if and where debugging output is displayed. This value is set via the console and is saved in EEPROM. When the value of diagNose = 1, all debug output is sent to the console and when it is 2, the output goes to serial console. If you set diagNose to 2 and reboot, you can follow the complete boot-up process via serial. <br>
 If you issue **10;diag** in the console, the answer = 'set diagnose to 1 or 2 or 0'. <br>
 Important: Set the value to 0 when not needed to save resources.  
 
