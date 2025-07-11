@@ -11,7 +11,8 @@ If you type 10;HELP you get a list of the commands:
 
 ## web console
 If you click console in the menu, you enter the web console. The help button shows what commands you can use.
-
+## serial monitor
+If you click help in monitor, you get a list of what commands you can use.
 ## healthcheck
 When 10;health is typed in the console, the Zigbee coordinator is tested and, when not running, restarted. Also the mqtt connection is tested and the time retrieval.
 
@@ -22,6 +23,10 @@ The zigbee commands have the following format:
 * byte 3 and 4  the command
 * byte 5 --->   the data
 * last byte(s)  checksum 
+
+Via the console or serial monitor, we can issue a zigbee message, following the protocol preceeding FE and length and<br>
+ended with the checksum, or a raw message, nothing more or less the your input.
+10;ZBT=1024AABBCC 
 
 When we issue a command via serial console this only contains the command and the data e.g. 10;zbt=2710AABBCC.
 The 'FE', length and checksum are added by the software. Examen 'sendZB' in the output.
