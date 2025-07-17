@@ -1,4 +1,4 @@
-Since this software is public, it would be easy to hack. This is why we have the option to configure a security. This means that the access to configuration pages is prevented from outside our home network. Therefor the IP of the client is compared with that of the router. When there is a match (e.g. both have "192.168." (8 characters), the client is from inside.
+Since this software is public, it would be easy to hack. This is why we have the option to configure a security value. This means that the access to configuration pages is prevented from outside our home network. Therefor the IP of the client is compared with that of the router. When there is a match (e.g. both have "192.168." (8 characters), the client is from inside.
 
 The securitylevel variable ( configurable via the wifi config portal) is used to configure the length of the first part that should match.
 example 1: With a router IP starting with "172.30.1" and a client with "172.30.0.25" we can set the security level 7. Only "172.30." (the first 7 characters) match.
