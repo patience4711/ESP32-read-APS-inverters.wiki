@@ -17,4 +17,6 @@ You will not see the effect immediately because the inverter is polled once in 5
 
 ### REMEMBER
 Once this value is set, it is retained in the inverter so it could be convenient to reset it to a high value, say 500 at the end of each day. However you should do this before the inverter goes down, well before dark.<br><br>
-![graph2](https://github.com/user-attachments/assets/d76e96b7-e017-45da-a8f8-ba437384c042)
+
+![graph4](https://github.com/user-attachments/assets/7dba74c3-a5ac-44e6-8a23-0c8606c24e64)
+
