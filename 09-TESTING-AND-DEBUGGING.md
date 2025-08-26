@@ -24,12 +24,11 @@ The zigbee commands have the following format:
 * byte 5 --->   the data
 * last byte(s)  checksum 
 
-Via the console or serial monitor, we can issue a zigbee message, following the protocol preceeding FE and length and<br>
-ended with the checksum, or a raw message, nothing more or less the your input.
-10;ZBT=1024AABBCC 
+We can issue a zigbee message via http, following the protocol preceeding FE and length and<br>
+ended with the checksum. Like http://ip_of_ecu/SENDZIGBEE?debug?mes=1024AABBCC 
 
-When we issue a command via serial console this only contains the command and the data e.g. 10;zbt=2710AABBCC.
-The 'FE', length and checksum are added by the software. Examen 'sendZB' in the output.
+When we issue a zigbee message, this only contains the command and the data e.g. mes=2710AABBCC.
+The 'FE', length and checksum are added by the software. View the output by clicking the link you get wen the api was sent.
 
 ## 10;DIAG
 We can set a variable 'diagnose' to determine if and where debugging output is displayed. This value is set via the console and is saved in EEPROM. When the value of diagNose = 1, all debug output is sent to the console and when it is 2, the output goes to serial console. If you set diagNose to 2 and reboot, you can follow the complete boot-up process via serial. <br>
@@ -40,7 +39,7 @@ Important: Set the value to 0 when not needed to save resources.
 If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type a message like **10;zbt=12AB24**. Your message (converted to a zigbee message) will be echo-ed back.
 
 ## Zigbee loopback
-To test if the zigbee module is correctly wired, we can issue a zigbee command like '10;zbt=2710AABBCC'. The console shows:
+To test if the zigbee module is correctly wired, we can issue a zigbee command like '10;zbt=2710AABBCC'. The debug file shows:
 * going to send a teststring, len=17
 * sendCmd = FE032710AABBCCE9
 * answer FE036710AABBCCA9
@@ -49,7 +48,7 @@ In this case the data sent (AABBCC) was returned, so the serial communication is
 When there is no text after 'answer', there is no answer.
 ## polling
 We can poll manually to see the issued command and the extracted inverter data.
-If we want to poll inverter 0 we issue '10;poll=0'
+If we want trigger a poll of inverter 0 we issue '**http://ip_of_ecu/INVERTERPOLL?inv=0**'
 ## tricks
 We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, we can see what is happening in the console.
 
