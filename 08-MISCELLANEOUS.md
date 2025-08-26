@@ -19,5 +19,5 @@ The numeric values are float. For inverters with 4 channels the other two channe
 Another link like ****http://ip_of_esp_ecu/get.Power?inv=0**** will provide the production of a certain inverter.
 
 You can send a zigbee message with http://ip_of_esp_ecu/SENDZIGBEE?debug&mes=2710AABBCC. The addition debug& means that the debug info is stacked in a file and when done, you can click a link to view it.
-The same goes for http://ip_of_esp_ecu/THROTTLE?debug&inv=0&val=300 and http://ip_of_esp_ecu/INVERTERPOLL?debug&inv=0
-Pay attention: never use the debug option in production environment, this will most certainly cause crashes. When done with debugging it is always wise te reboot.
+The same goes for http://ip_of_esp_ecu/THROTTLE?debug&inv=0&val=300 and http://ip_of_esp_ecu/INVERTERPOLL?debug&inv=0<br>
+**Pay attention:** Never use the debug option in production environment, this will most certainly cause crashes. When done with debugging it is always wise te reboot.
