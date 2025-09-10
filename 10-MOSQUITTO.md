@@ -34,7 +34,7 @@ In domoticz you can define a sensor for a pv unit. This sensor has an identity (
 Also a sensor must be defined. More info is available in the issues [here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/issues/43) and [here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/issues/57).
 
 ## testing
-if you send an api like **http://ip_of_ecu/TESTMQTT?debug** a message '{test}' is send and the debug info is stored in a file that you can view.
+If you send an api like **http://ip_of_ecu/TESTMQTT?debug** , the mqtt connection is refreshed, a message '{test}' is send and the debug info is stored in a file that you can view.
 
 ## get data
 We can trigger the poll of an inverter by sending a json like {"poll":1} to get inverter 1 polled. The data will be returned then. This only works if autopolling (settings) is disabled.
