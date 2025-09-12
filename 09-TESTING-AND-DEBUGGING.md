@@ -10,7 +10,7 @@ Via the serial console we can do various tests and watch the debug info on the s
 If you type 10;HELP you get a list of the commands:
 
 ## web console
-If you click console in the menu, you enter the web console. The help button shows what commands you can use.
+If you click console in the menu, you enter the web console. In principle all debug info is now displayed in this page. Please see [trics](https://github.com/patience4711/ESP32-read-APS-inverters/wiki/09-TESTING-AND-DEBUGGING#tricks). You can also issue certain actions, the help button shows what commands you can use.
 ## serial monitor
 If you click help in monitor, you get a list of what commands you can use.
 ## healthcheck
@@ -50,7 +50,7 @@ When there is no text after 'answer', there is no answer.
 We can poll manually to see the issued command and the extracted inverter data.
 If we want trigger a poll of inverter 0 we issue '**http://ip_of_ecu/INVERTERPOLL?inv=0**'
 ## tricks
-We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, we can see what is happening in the console.
+We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, or save a form, we can see what is happening in the console.
 ## api with debug option
 The are api's we can send with a debug argument. When we do that, the debug info is saved in a file we can view. 
 - http://ip_of_esp_ecu/SENDZIGBEE?debug&mes=2710AABBCC.  
