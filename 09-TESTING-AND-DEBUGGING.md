@@ -1,9 +1,6 @@
 This system has a lot of debug capabilities. There is an infopage with a variables dump that can indicate where values are wrong.
 And there is a log that shows when erroneous events occurred. Furtermore we have the serial console and a web console.<br>
 
-## Zigbee Signal Quality
-When the signal quality is bad, the communication may have errors. So we have to position the esp-ecu as such that the range is short and there are as few obstacles as possible. You can find the best position with the help of the signal quality value that is displayed in data page of the inverter.
-
 ## serial console
 To use the serial console you have to open a serial monitor to the USB port of your device. Or use the "serial communicator" included in the zipfile.
 Via the serial console we can do various tests and watch the debug info on the screen. The console commands are always preceded with '10;'.<br>
