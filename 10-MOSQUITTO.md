@@ -38,3 +38,6 @@ If you send an api like **http://ip_of_ecu/TESTMQTT?debug** , the mqtt connectio
 
 ## get data
 We can trigger the poll of an inverter by sending a json like {"poll":1} to get inverter 1 polled. The data will be returned then. This only works if autopolling (settings) is disabled.
+
+## throttle
+We can send a mosquitto message in json format like {"throttle":1,"val":300} (throttle inverter 1 to 300)
