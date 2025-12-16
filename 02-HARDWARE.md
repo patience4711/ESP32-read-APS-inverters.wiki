@@ -1,6 +1,6 @@
 ## b.o.m.
 for this project you need:
-* an ESP32 or similar boards with ESP32
+* an ESP32 or similar boards with ESP32 (att: not C3 S2 S3 S6 H6)
 * a zigbee module cc3530 or cc 2531
 * a power supply with micro usb 3A
 * 5 dupont wires (or soldering skills) <br> 
