@@ -48,7 +48,7 @@ We can poll manually to see the issued command and the extracted inverter data.
 If we want trigger a poll of inverter 0 we issue '**http://ip_of_ecu/INVERTERPOLL?inv=0**'
 ## tricks
 We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, or save a form, we can see what is happening in the console.
-## api with debug option
+## api with debug option (not yet implemented, to come in v 1_5)
 The are api's we can send with a debug argument. When we do that, the debug info is saved in a file we can view. 
 - http://ip_of_esp_ecu/SENDZIGBEE?debug&mes=2710AABBCC.  
 - http://ip_of_esp_ecu/THROTTLE?debug&inv=0&val=300 
